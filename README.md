@@ -12,3 +12,11 @@ On a phone, turn it sideways.
 - Building heights and shapes were measured with the help of ITU3BEE, the 3D virtual campus of ITU.
 - Sunlight: NASA POWER.
 - The solar panels are a student proposal, not a real installation. This is not an official page of ITU.
+
+### Sound
+
+A computer starts with sound, a phone starts without. The speaker button or the M key turns it on and off.
+
+- Piano and strings: [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE), CC0.
+- Bee: [Bee buzzing sound (animal noises)](https://commons.wikimedia.org/wiki/File:Bee_buzzing_sound_(animal_noises).opus) by Spanac, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), edited.
+- Day and night air: public domain field recordings from [Radio Aporee](https://aporee.org/maps/), edited and mixed: 68806_79813 (alibalciweb), 67587_78239 (jakob.roth), 63333_72858 (Heleste), 61465_70804 (Flavien Gillié), 51620_58914 (Maxime Quardon). They were not recorded on the ITU campus.
