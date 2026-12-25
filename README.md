@@ -6,6 +6,8 @@ Open it: https://ahmedkececi.github.io/how-old-is-your-light/
 
 On a phone, turn it sideways.
 
+LS Matrix, film, documents and sources: https://ahmedkececi.github.io/how-old-is-your-light/library/
+
 ## Sources
 
 - Map data © OpenStreetMap contributors, available under the Open Database License (openstreetmap.org/copyright).
