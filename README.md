@@ -9,6 +9,6 @@ On a phone, turn it sideways.
 ## Sources
 
 - Map data © OpenStreetMap contributors, available under the Open Database License (openstreetmap.org/copyright).
-- Building shapes were compared with ITU3BEE, the 3D virtual campus of ITU.
+- Building heights and shapes were measured with the help of ITU3BEE, the 3D virtual campus of ITU.
 - Sunlight: NASA POWER.
 - The solar panels are a student proposal, not a real installation. This is not an official page of ITU.
